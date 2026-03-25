@@ -1,2 +1,8 @@
-# Gowtham-S---My-first-project
-A simple python program to check voting eligibility based on age.
+# Voting eligibility check
+
+age = int(input("Enter your age: "))
+
+if age >= 18:
+    print("You are eligible to vote.")
+else:
+    print("You are not eligible to vote.")
